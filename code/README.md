@@ -7,8 +7,8 @@
 
 ## Что нужно
 
-- Windows, Python 3.10 или новее (python.org). Для `patchmon.py`, `generate.py`, `experiment.py` и тестов дополнительные библиотеки не нужны.
-- Для графиков (`charts.py`) нужен `matplotlib`, для сборки постера и презентации ещё `playwright`, `segno` и Google Chrome. Для проверки программы они не нужны.
+- Windows, Python 3.10 или новее (python.org). Дополнительные библиотеки не нужны.
+- Графики в `results/` построены скриптом `charts.py` из исходного кода (для него нужен `matplotlib`); для проверки программы он не нужен.
 
 ## Как запустить
 
@@ -84,8 +84,7 @@ python patchmon.py --catalog data/catalog.json --inventory host.json
 | `patchmon.py` | программа: способы проверки, прототип, командная строка |
 | `generate.py` | генератор синтетических данных и проверка эталонных меток |
 | `experiment.py` | семь проверок, подсчёт показателей |
-| `charts.py` | графики (нужен matplotlib) |
+| `charts.py` | графики, лежит в исходном коде (нужен matplotlib) |
 | `test_patchmon.py` | самопроверки |
 | `collect_windows.ps1` | сбор сведений с реального Windows-узла |
-| `build_poster.py`, `build_slides.py`, `common.py`, `team.json` | сборка постера А1 и презентации |
 | `data/`, `results/` | данные и результаты |
